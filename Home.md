@@ -6,6 +6,8 @@ Pour cela, le fournisseur envoie la liste des produits dans un fichier Json que 
 
 Les autres applications peuvent nous demander la liste complète des produits ou alors uniquement les informations sur un produit.
 
+Attention toutefois au prix qui est un entier que nous avons multiplié par 100 afin d''éviter de devoir transporter des valeurs décimales. Pensez donc à diviser tous les prix par 100.
+
 Pour la liste, il faut utiliser le WebService suivant : https://catalogueproduit/api/data
 
 Pour un produit précis, il faut utiliser le WebService suivant : https://catalogueproduit/api/data?id=1
